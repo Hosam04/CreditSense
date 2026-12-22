@@ -20,6 +20,9 @@ dist/
 .DS_Store
 Thumbs.db
 
+# ---- Dataset and generated data files ----
+data/*.csv
+
 # ---- Model artifacts (optional: uncomment if you prefer not to commit them) ----
 # models/xgb.json
 # models/calibrator.pkl
